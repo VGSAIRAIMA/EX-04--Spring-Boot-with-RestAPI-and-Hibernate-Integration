@@ -1,5 +1,7 @@
 # Exp-04-Spring-Boot-with-REST-API-and-Hibernate-Integration
 
+## NAME: V G SAIRAIMA
+## REG NO: 212225040359
 ## AIM:
 To develop a Spring Boot application to store and retrieve data from a Movies database using Object Relational Mapping (ORM) with Hibernate and expose it via REST APIs.
 
@@ -99,3 +101,25 @@ public class MovieController {
         }).orElse(ResponseEntity.notFound().build());
     }
 }
+
+## OUPTUT
+
+## POST
+
+<img width="1901" height="1016" alt="Screenshot 2026-12-02 193137" src="https://github.com/user-attachments/assets/0bf3cb73-1fb9-49c9-a21d-3089c713bd58" />
+
+## GET
+
+<img width="951" height="1077" alt="Screenshot 2026-12-02 193155" src="https://github.com/user-attachments/assets/b66de578-a552-4174-b152-ccf09d42860f" />
+
+## PUT
+
+<img width="950" height="1015" alt="Screenshot 2026-12-02 193232" src="https://github.com/user-attachments/assets/e83047a6-0c77-436c-8dac-55044f5339bd" />
+
+## DELETE
+
+<img width="960" height="1015" alt="Screenshot 2026-12-02 193301" src="https://github.com/user-attachments/assets/3ead23bb-4bb3-406e-967d-2634d7aaf150" />
+
+## RESULT:
+
+Hence , to develop a Spring Boot application to store and retrieve data from a Movies database using Object Relational Mapping (ORM) with Hibernate and expose it via REST APIs is completed successfully.
